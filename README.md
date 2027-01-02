@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg" width="100%" alt="Surjune R.S | Software engineering, backend and full-stack development, AI search and security. Technical Co-Lead at SKASC. Hacker House Goa top-three project winner.">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg" width="100%" alt="Surjune R.S | Software engineering, backend and full-stack development, AI search and security. AWS AI Head at SKASC. GDG Cloud and Cybersecurity Lead at SKASC. Hacker House Goa top-three project winner.">
 </picture>
 
 <a href="https://www.linkedin.com/in/surjune/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="mailto:rajeswaris329@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-light.svg" height="44" alt="Email"></picture></a>
 
 </div>
 
-<p align="center"><b>Software engineering · Backend & full-stack · B.Sc. Data Science (2025–2028)</b></p>
+<p align="center"><b>AI & Software Engineer · Data Analyst · Cybersecurity Enthusiast · B.Sc. Data Science (2025–2028)</b></p>
 
 <br>
 
