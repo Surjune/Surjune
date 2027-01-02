@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-dark.svg?v=20270102-3">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg?v=20270102-3" width="100%" alt="Surjune R S | AI and Software Engineer, Data Analyst, Cybersecurity Enthusiast. AWS AI Head at SKASC. GDG Cloud and Cybersecurity Lead at SKASC. Hacker House Goa top-three project winner.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-dark.svg?v=20270102-5">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg?v=20270102-5" width="100%" alt="Surjune R S | AI and Software Engineer, Data Analyst, Cybersecurity Enthusiast. AWS AI Head at SKASC. GDG Cloud and Cybersecurity Lead at SKASC. Hacker House Goa top-three project winner.">
 </picture>
 
 <a href="https://www.linkedin.com/in/surjune/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="mailto:rajeswaris329@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-light.svg" height="44" alt="Email"></picture></a>
@@ -14,8 +14,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/about-dark.svg?v=20270102-2">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/about-light.svg?v=20270102-2" width="100%" alt="About: I'm a B.Sc. Data Science student at SKASC. I enjoy working on problems that need both software and data. Constels has taken me into geospatial analytics, Sonic-RAG into multilingual search, and SudoWall into security for AI agents. Hackathons are a big part of how I learn: taking an idea, getting it to work under pressure, then refining it after the event. Open to Software and AI Engineering, Cybersecurity and Data Analyst opportunities.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/about-dark.svg?v=20270102-5">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/about-light.svg?v=20270102-5" width="100%" alt="About: I'm a B.Sc. Data Science student at SKASC. I enjoy working on real-world problems and building things that make people's work a little easier and add value to society. I'm curious about pretty much everything, from AI and software to data and cybersecurity. Right now, I'm learning by trying things for myself, one project at a time. A jack of all trades in the making. Open to Software and AI Engineering, Cybersecurity and Data Analyst opportunities.">
 </picture>
 
 <br><br>

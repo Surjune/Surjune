@@ -339,11 +339,32 @@ def card_hero(p: dict, t: dict) -> str:
     meta = f"{p['pronouns']}  ·  {p['location']}  ·  {p['education']}"
     parts.append(text(PAD, 188, meta, 15, t["muted"]))
 
-    parts.append(f'<path d="M{PAD} 214H560" stroke="{t["border"]}"/>')
-    columns = [PAD, 150, 330]
-    for x, item in zip(columns, p["highlights"]):
-        parts.append(text(x, 252, item["value"], 22, t["text"], weight=700))
-        parts.append(text(x, 274, item["label"], 11, t["muted"], mono=True, spacing=1.2))
+    # Measure the full highlight text, then distribute spare room evenly.
+    # Keep this row clear of the radar and tolerate longer user-edited labels.
+    highlights = p["highlights"]
+    row_right = 610
+    span = row_right - PAD
+    count = len(highlights)
+    min_gap = 22
+    value_size, label_size, label_spacing = 22, 11, 1.2
+    widths = [
+        max(len(item["value"]) * value_size * 0.57,
+            width_of(item["label"], label_size, mono=True) + max(0, len(item["label"]) - 1) * label_spacing)
+        for item in highlights
+    ]
+    scale = min(1.0, (span - (count - 1) * min_gap) / max(1, sum(widths)))
+    widths = [w * scale for w in widths]
+    gap = (span - sum(widths)) / max(1, count - 1)
+    parts.append(f'<path d="M{PAD} 214H{row_right}" stroke="{t["border"]}"/>')
+    x = PAD
+    for i, (item, width) in enumerate(zip(highlights, widths)):
+        parts.append(text(x, 252, item["value"], round(value_size * scale, 2), t["text"], weight=700))
+        parts.append(text(x, 274, item["label"], round(label_size * scale, 2), t["muted"],
+                          mono=True, spacing=round(label_spacing * scale, 2)))
+        if i < count - 1:
+            separator = x + width + gap / 2
+            parts.append(f'<path d="M{separator:.1f} 234V280" stroke="{t["border"]}"/>')
+        x += width + gap
 
     css = cycle_css("role", len(p["roles"]), step)
     return document(t, height, "".join(parts), f"{p['name']} — {', '.join(p['roles'])}", css)
