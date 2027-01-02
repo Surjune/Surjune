@@ -2,18 +2,20 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg" width="100%" alt="Surjune R.S — Agentic AI Developer, Cybersecurity and AI Safety, RAG and Voice Systems, AWS AI Head at SKASC. 8+ hackathons, Most Deployable at AI for Sustainable Cities.">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg" width="100%" alt="Surjune R.S | Software engineering, backend and full-stack development, AI search and security. Technical Co-Lead at SKASC. Hacker House Goa top-three project winner.">
 </picture>
 
 <a href="https://www.linkedin.com/in/surjune/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="mailto:rajeswaris329@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-light.svg" height="44" alt="Email"></picture></a>
 
 </div>
 
+<p align="center"><b>Software engineering · Backend & full-stack · B.Sc. Data Science (2025–2028)</b></p>
+
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/about-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/about-light.svg" width="100%" alt="About: B.Sc. Data Science undergraduate at Sri Krishna Arts and Science College, building practical systems across AI, security and full-stack development. Building airwatch, AUV-3D and diode-sentinel. Open to AI/ML, full-stack, data analysis and cybersecurity roles.">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/about-light.svg" width="100%" alt="About: B.Sc. Data Science undergraduate at Sri Krishna Arts and Science College, building backend services, full-stack applications and cloud-native systems with Python, Java and TypeScript. My projects span geospatial analytics, low-latency search and AI security. I build with a focus on reliable APIs, testable code and practical deployments. Intern at SudoWall since November 2026; former CLIENS intern. Open to software development engineering internships.">
 </picture>
 
 <br><br>
@@ -21,21 +23,32 @@
 <a href="https://github.com/Surjune?tab=repositories">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/work-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/work-light.svg" width="100%" alt="Selected work: airwatch, AUV-3D, diode-sentinel, Face-Detector and Sonic-Rag.">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/work-light.svg" width="100%" alt="Selected work: Constels, SudoWall, Sonic-RAG, Prompt Shield and AirWatch.">
 </picture>
 </a>
 
 <p align="center">
-<a href="https://github.com/Surjune/airwatch"><b>airwatch</b></a> <sup><a href="https://airwatch-cbe.duckdns.org/">live ↗</a></sup>
+<a href="https://github.com/Surjune/Constels"><b>Constels</b></a>
 &nbsp;·&nbsp;
-<a href="https://github.com/Surjune/AUV-3D"><b>AUV-3D</b></a> <sup><a href="https://auv.lightninglogics.me">live ↗</a></sup>
+<a href="https://github.com/ABDULMUNAFZ/sudowall"><b>SudoWall</b> (team project)</a>
 &nbsp;·&nbsp;
-<a href="https://github.com/Surjune/diode-sentinel"><b>diode-sentinel</b></a>
+<a href="https://github.com/Surjune/Sonic-Rag"><b>Sonic-RAG</b></a>
 &nbsp;·&nbsp;
-<a href="https://github.com/Surjune/Face-Detector"><b>Face-Detector</b></a>
+<a href="https://github.com/Surjune/Prompt_Shield"><b>Prompt Shield</b></a>
 &nbsp;·&nbsp;
-<a href="https://github.com/Surjune/Sonic-Rag"><b>Sonic-Rag</b></a> <sup><a href="https://www.lightninglogics.me/">live ↗</a></sup>
+<a href="https://github.com/Surjune/airwatch"><b>AirWatch</b></a>
 </p>
+
+### Software projects
+
+| Project | Engineering focus |
+| :--- | :--- |
+| **[Constels](https://github.com/Surjune/Constels)** | Climate-aware concrete screening across 37 Tamil Nadu districts with geospatial site analysis, deterministic checks and downloadable PDF reports. |
+| **[SudoWall](https://github.com/ABDULMUNAFZ/sudowall)** | Co-developed an open-source firewall for AI agents that checks MCP tool calls, pauses risky actions and keeps tamper-evident audit records. HH Goa top-three winner. |
+| **[Sonic-RAG](https://github.com/Surjune/Sonic-Rag)** | Voice-enabled search in English, Hindi and Tamil with grounded responses and CPU retrieval. Project benchmark: 48 ms median retrieval latency. |
+| **[Prompt Shield](https://github.com/Surjune/Prompt_Shield)** | Browser extension, FastAPI policy engine and Next.js dashboard for prompt-injection defense, secret detection and redacted audit logging. |
+| **[AirWatch](https://github.com/Surjune/airwatch)** | Hyperlocal pollution hotspot detection using wind and sensor data, with source attribution and uncertainty-aware alerts for Indian cities. |
+
 
 <details>
 <summary><b>More things I've built</b></summary>
@@ -44,7 +57,6 @@
 
 | Project | What it does |
 | :--- | :--- |
-| **[Prompt_Shield (ASIPE)](https://github.com/Surjune/Prompt_Shield)** | Real-time DLP and prompt-injection defense for ChatGPT and Gemini. A Manifest V3 extension halts unsafe prompts at the DOM capture phase, a FastAPI engine scores risk and rewrites them, and a Next.js console handles governance |
 | **[fraudtrail](https://github.com/Surjune/fraudtrail)** | Agentic card-fraud investigation on TigerGraph Savanna. Gathers evidence from the graph, names the pattern, asks for more evidence when unsure, and writes every case back as memory |
 | **[JARNS](https://github.com/Surjune/JARNS)** | Enterprise RAG enforcing access control *inside* retrieval rather than on model output. Hybrid search (vector + BM25 + RRF), PII redaction at ingest, full audit trail. **200-probe access-control suite: zero leaks** |
 | **[Hajune](https://github.com/Surjune/Hajune)** | Tanglish (`.tml`) — a transpiled language with phonetic Tamil keywords in Roman script (`uruvaaku`, `irundhal`, `solluu`), so Tamil-medium students learn programming logic without an English barrier |
@@ -54,11 +66,27 @@
 
 </details>
 
+### Experience
+
+- **SudoWall** — Intern | November 2026–present
+- **CLIENS** — Intern | August–October 2026
+- **Technical Co-Lead, Department of Computer Technology & Data Science, SKASC** | Since August 2026
+
+### Hackathons & achievements
+
+- **Hacker House Goa 2026** (Oct 2026) — Top-three winning project, SudoWall; selected among 247 builders at an event with 57,000+ applications.
+- **GDG Coimbatore / Tech for Good** (Aug 2026) — Most Deployable, Sustainable Cities & Climate Action.
+- **AgntID Hackathon** (Oct 2026) — Participated in the agent security challenge.
+- **NIRAL, Sri Shakthi Institute of Engineering and Technology** (Dec 2026) — Best Innovator and Best Project Built with ElevenLabs (Constels).
+- **FIESTAA ’26** (Feb 2026) — First prize, Tech in a Box.
+- **SRCAS Hackathon 2.0** (Dec 2025) — Third place, IT track.
+- **HACKMARATHON 2K26** (Feb 2026) — Third place.
+
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/stack-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/stack-light.svg" width="100%" alt="Tech stack: Python, TypeScript, JavaScript, Solidity, HTML, CSS, React, Next.js, Three.js, FastAPI, Flask, Node.js, PostgreSQL, PostGIS, SQLite, SQLAlchemy, Pydantic, Gemini, Earth Engine, Docker, GitHub Actions, AWS, Ethereum and STM32.">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/stack-light.svg" width="100%" alt="Tech stack: Python, Java, TypeScript, JavaScript, SQL, HTML, CSS, FastAPI, Flask, React, Next.js, Node.js, PostgreSQL, PostGIS, SQLite, SQLAlchemy, Pydantic, Git, Docker, GitHub Actions, Vercel, Render and AWS.">
 </picture>
 
 <br><br>

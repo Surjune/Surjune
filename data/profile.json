@@ -5,118 +5,232 @@
   "location": "Coimbatore, India",
   "education": "B.Sc. Data Science @ SKASC",
   "roles": [
-    "Agentic AI Developer",
-    "Cybersecurity & AI Safety",
-    "RAG + Voice Systems",
-    "AWS AI Head @ SKASC"
+    "Software Engineering",
+    "Backend & Full-Stack Development",
+    "AI, Search & Security Systems",
+    "Technical Co-Lead @ SKASC"
   ],
   "highlights": [
-    { "value": "8+", "label": "HACKATHONS" },
-    { "value": "AWS AI Head", "label": "@ SKASC" },
-    { "value": "Most Deployable", "label": "AI FOR SUSTAINABLE CITIES" }
+    {
+      "value": "8+",
+      "label": "HACKATHONS"
+    },
+    {
+      "value": "Top 3",
+      "label": "HACKER HOUSE GOA"
+    },
+    {
+      "value": "Most Deployable",
+      "label": "GDG COIMBATORE"
+    }
   ],
-  "about": "B.Sc. Data Science undergraduate at Sri Krishna Arts and Science College, building practical systems across AI, security and full-stack development. I care about numbers that are measured rather than claimed, models that refuse rather than invent, and security enforced at the layer where it actually binds.",
+  "about": "B.Sc. Data Science undergraduate at Sri Krishna Arts and Science College, building backend services, full-stack applications and cloud-native systems with Python, Java and TypeScript. My projects span geospatial analytics, low-latency search and AI security. I build with a focus on reliable APIs, testable code and practical deployments.",
   "now": [
-    { "label": "BUILDING", "value": "airwatch, AUV-3D and diode-sentinel" },
-    { "label": "FOCUS", "value": "Agentic AI, AI security, RAG and voice systems" },
-    { "label": "OPEN TO", "value": "AI/ML, full-stack, data analysis and cybersecurity roles" }
+    {
+      "label": "EXPERIENCE",
+      "value": "SudoWall intern (Nov 2026–present); CLIENS intern (Aug–Oct 2026)"
+    },
+    {
+      "label": "FOCUS",
+      "value": "Backend APIs, databases, full-stack software and cloud deployments"
+    },
+    {
+      "label": "OPEN TO",
+      "value": "Software development engineering internships"
+    }
   ],
   "projects": [
     {
-      "name": "airwatch",
-      "repo": "https://github.com/Surjune/airwatch",
-      "live": "https://airwatch-cbe.duckdns.org/",
-      "summary": "Hyperlocal air quality for Indian cities. Finds the hotspots a city average hides, traces them to likely sources with wind data, and alerts the responsible district.",
-      "tags": ["Python", "FastAPI", "React", "PostGIS", "Gemini", "Earth Engine"]
-    },
-    {
-      "name": "AUV-3D",
-      "repo": "https://github.com/Surjune/AUV-3D",
-      "live": "https://auv.lightninglogics.me",
-      "summary": "Interactive 3D digital twin of an adaptive, software-defined sonar transmitter payload for underwater vehicles, with signal, power and frequency-plan views.",
-      "tags": ["Three.js", "Python", "STM32", "Digital Twin"]
-    },
-    {
-      "name": "diode-sentinel",
-      "repo": "https://github.com/Surjune/diode-sentinel",
+      "name": "Constels",
+      "repo": "https://github.com/Surjune/Constels",
       "live": null,
-      "summary": "Passive, real-time AI/ML threat detection on one-way IP traffic. Read-only with no decryption, explainable alerts, and a hash-chained evidence ledger.",
-      "tags": ["Python", "FastAPI", "IPFIX", "JA3", "Explainable AI"]
+      "summary": "Climate-aware concrete screening across 37 Tamil Nadu districts with geospatial site analysis, deterministic checks and downloadable PDF reports.",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "React",
+        "PostGIS",
+        "TypeScript"
+      ]
     },
     {
-      "name": "Face-Detector",
-      "repo": "https://github.com/Surjune/Face-Detector",
+      "name": "SudoWall",
+      "repo": "https://github.com/ABDULMUNAFZ/sudowall",
       "live": null,
-      "summary": "Detects and encodes a face, finds a genuine matching post on social media, and anchors it on Ethereum Sepolia as tamper-evident proof anyone can re-verify.",
-      "tags": ["Python", "Solidity", "Ethereum", "Computer Vision"]
+      "summary": "Co-developed an open-source firewall for AI agents that checks MCP tool calls, pauses risky actions and keeps tamper-evident audit records. HH Goa top-three winner.",
+      "tags": [
+        "TypeScript",
+        "Node.js",
+        "MCP",
+        "Testing",
+        "Security"
+      ]
     },
     {
-      "name": "Sonic-Rag",
+      "name": "Sonic-RAG",
       "repo": "https://github.com/Surjune/Sonic-Rag",
-      "live": "https://www.lightninglogics.me/",
-      "summary": "Voice-enabled Indic RAG over 194,904 vectors in English, Hindi and Tamil. 48 ms P50 retrieval on CPU, and a grounding threshold that refuses rather than invents.",
-      "tags": ["Python", "TypeScript", "RAG", "Speech", "Docker"]
+      "live": null,
+      "summary": "Voice-enabled search in English, Hindi and Tamil with grounded responses and CPU retrieval. Project benchmark: 48 ms median retrieval latency.",
+      "tags": [
+        "Python",
+        "TypeScript",
+        "FAISS",
+        "REST APIs",
+        "RAG"
+      ]
+    },
+    {
+      "name": "Prompt Shield",
+      "repo": "https://github.com/Surjune/Prompt_Shield",
+      "live": null,
+      "summary": "Browser extension, FastAPI policy engine and Next.js dashboard for prompt-injection defense, secret detection and redacted audit logging.",
+      "tags": [
+        "TypeScript",
+        "FastAPI",
+        "Next.js",
+        "SQLite",
+        "Security"
+      ]
+    },
+    {
+      "name": "AirWatch",
+      "repo": "https://github.com/Surjune/airwatch",
+      "live": null,
+      "summary": "Hyperlocal pollution hotspot detection using wind and sensor data, with source attribution and uncertainty-aware alerts for Indian cities.",
+      "tags": [
+        "Python",
+        "React",
+        "PostGIS",
+        "FastAPI",
+        "CI"
+      ]
     }
   ],
   "stack": [
     {
       "group": "LANGUAGES",
       "items": [
-        { "name": "Python", "icon": "python" },
-        { "name": "TypeScript", "icon": "typescript" },
-        { "name": "JavaScript", "icon": "javascript" },
-        { "name": "Solidity", "icon": "solidity" },
-        { "name": "HTML", "icon": "html5" },
-        { "name": "CSS", "icon": "css" }
+        {
+          "name": "Python",
+          "icon": "python"
+        },
+        {
+          "name": "Java",
+          "icon": null
+        },
+        {
+          "name": "TypeScript",
+          "icon": "typescript"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "javascript"
+        },
+        {
+          "name": "SQL",
+          "icon": null
+        },
+        {
+          "name": "HTML",
+          "icon": "html5"
+        },
+        {
+          "name": "CSS",
+          "icon": "css"
+        }
       ]
     },
     {
       "group": "FRAMEWORKS",
       "items": [
-        { "name": "React", "icon": "react" },
-        { "name": "Next.js", "icon": "nextdotjs" },
-        { "name": "Three.js", "icon": "threedotjs" },
-        { "name": "FastAPI", "icon": "fastapi" },
-        { "name": "Flask", "icon": "flask" },
-        { "name": "Node.js", "icon": "nodedotjs" }
+        {
+          "name": "FastAPI",
+          "icon": "fastapi"
+        },
+        {
+          "name": "Flask",
+          "icon": "flask"
+        },
+        {
+          "name": "React",
+          "icon": "react"
+        },
+        {
+          "name": "Next.js",
+          "icon": "nextdotjs"
+        },
+        {
+          "name": "Node.js",
+          "icon": "nodedotjs"
+        }
       ]
     },
     {
-      "group": "DATA",
+      "group": "DATABASES",
       "items": [
-        { "name": "PostgreSQL", "icon": "postgresql" },
-        { "name": "PostGIS", "icon": "postgresql" },
-        { "name": "SQLite", "icon": "sqlite" },
-        { "name": "SQLAlchemy", "icon": "sqlalchemy" },
-        { "name": "Pydantic", "icon": "pydantic" }
+        {
+          "name": "PostgreSQL",
+          "icon": "postgresql"
+        },
+        {
+          "name": "PostGIS",
+          "icon": "postgresql"
+        },
+        {
+          "name": "SQLite",
+          "icon": "sqlite"
+        },
+        {
+          "name": "SQLAlchemy",
+          "icon": "sqlalchemy"
+        },
+        {
+          "name": "Pydantic",
+          "icon": "pydantic"
+        }
       ]
     },
     {
-      "group": "AI · CLOUD · HW",
+      "group": "DEVOPS",
       "items": [
-        { "name": "Gemini", "icon": "googlegemini" },
-        { "name": "Earth Engine", "icon": "googleearthengine" },
-        { "name": "Docker", "icon": "docker" },
-        { "name": "Actions", "icon": "githubactions" },
-        { "name": "AWS", "icon": null },
-        { "name": "Ethereum", "icon": "ethereum" },
-        { "name": "STM32", "icon": "stmicroelectronics" }
+        {
+          "name": "Git",
+          "icon": "git"
+        },
+        {
+          "name": "Docker",
+          "icon": "docker"
+        },
+        {
+          "name": "Actions",
+          "icon": "githubactions"
+        },
+        {
+          "name": "Vercel",
+          "icon": "vercel"
+        },
+        {
+          "name": "Render",
+          "icon": "render"
+        },
+        {
+          "name": "AWS",
+          "icon": null
+        }
       ]
     }
   ],
   "domains": [
-    "RAG",
+    "REST APIs",
+    "Backend development",
+    "Full-stack",
+    "Database design",
+    "Software testing",
+    "Cloud deployments",
     "Hybrid search",
-    "Agentic AI",
-    "Speech & TTS",
-    "Computer vision",
-    "Federated learning",
-    "Explainable AI",
-    "Data loss prevention",
-    "Prompt-injection defense",
-    "Intrusion detection",
-    "Network security",
-    "Digital twins"
+    "RAG",
+    "AI security",
+    "Geospatial analytics"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/in/surjune/",
