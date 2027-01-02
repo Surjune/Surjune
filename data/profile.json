@@ -1,14 +1,16 @@
 {
   "login": "Surjune",
-  "name": "Surjune R.S",
+  "name": "Surjune R S",
   "pronouns": "He/Him",
   "location": "Coimbatore, India",
   "education": "B.Sc. Data Science @ SKASC",
   "roles": [
-    "Software Engineering",
-    "Backend & Full-Stack Development",
-    "AI, Search & Security Systems",
-    "Technical Co-Lead @ SKASC"
+    "AI and Software Engineer",
+    "Data Analyst",
+    "Cybersecurity Enthusiast",
+    "AWS AI Head at SKASC",
+    "GDG Cloud and Cybersecurity Lead at SKASC",
+    "Hacker House Goa Top 3 Winner"
   ],
   "highlights": [
     {
@@ -24,19 +26,19 @@
       "label": "GDG COIMBATORE"
     }
   ],
-  "about": "B.Sc. Data Science undergraduate at Sri Krishna Arts and Science College, building backend services, full-stack applications and cloud-native systems with Python, Java and TypeScript. My projects span geospatial analytics, low-latency search and AI security. I build with a focus on reliable APIs, testable code and practical deployments.",
+  "about": "I'm a B.Sc. Data Science student at SKASC. I enjoy working on problems that need both software and data. Constels has taken me into geospatial analytics, Sonic-RAG into multilingual search, and SudoWall into security for AI agents. Hackathons are a big part of how I learn: taking an idea, getting it to work under pressure, then refining it after the event.",
   "now": [
     {
-      "label": "EXPERIENCE",
-      "value": "SudoWall intern (Nov 2026–present); CLIENS intern (Aug–Oct 2026)"
+      "label": "INTERNSHIPS",
+      "value": "SudoWall (Nov 2026–present); CLIENS (Aug–Oct 2026)"
     },
     {
       "label": "FOCUS",
-      "value": "Backend APIs, databases, full-stack software and cloud deployments"
+      "value": "AI & software engineering, data analytics and cybersecurity"
     },
     {
       "label": "OPEN TO",
-      "value": "Software development engineering internships"
+      "value": "Software and AI Engineering, Cybersecurity and Data Analyst opportunities"
     }
   ],
   "projects": [
@@ -235,5 +237,66 @@
   "links": {
     "linkedin": "https://www.linkedin.com/in/surjune/",
     "email": "rajeswaris329@gmail.com"
-  }
+  },
+  "experience": [
+    {
+      "date": "NOV 2026 – NOW",
+      "title": "SudoWall",
+      "description": "Intern"
+    },
+    {
+      "date": "AUG – OCT 2026",
+      "title": "CLIENS",
+      "description": "Intern"
+    },
+    {
+      "date": "AUG 2026 – NOW",
+      "title": "SKASC · Technical Co-Lead",
+      "description": "Department of Computer Technology & Data Science"
+    }
+  ],
+  "achievements": [
+    {
+      "date": "OCT 2026",
+      "title": "Hacker House Goa 2026",
+      "description": "Top-three winning project: SudoWall. Selected among 247 builders from 57,000+ applications.",
+      "badge": "TOP 3"
+    },
+    {
+      "date": "AUG 2026",
+      "title": "GDG Coimbatore / Tech for Good",
+      "description": "Most Deployable · Sustainable Cities & Climate Action.",
+      "badge": "AWARD"
+    },
+    {
+      "date": "OCT 2026",
+      "title": "AgntID Hackathon",
+      "description": "Participated in the agent security challenge.",
+      "badge": "PARTICIPANT"
+    },
+    {
+      "date": "DEC 2026",
+      "title": "NIRAL · Sri Shakthi Institute of Engineering and Technology",
+      "description": "Best Innovator and Best Project Built with ElevenLabs for Constels.",
+      "badge": "DUAL AWARD"
+    },
+    {
+      "date": "FEB 2026",
+      "title": "FIESTAA ’26",
+      "description": "Tech in a Box.",
+      "badge": "1ST PRIZE"
+    },
+    {
+      "date": "DEC 2025",
+      "title": "SRCAS Hackathon 2.0",
+      "description": "Third place in the IT track.",
+      "badge": "3RD PLACE"
+    },
+    {
+      "date": "FEB 2026",
+      "title": "HACKMARATHON 2K26",
+      "description": "Third place.",
+      "badge": "3RD PLACE"
+    }
+  ]
 }

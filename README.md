@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg" width="100%" alt="Surjune R.S | AI and Software Engineer , Data Analyst, Cybersecurity Enthusiast . AWS AI Head at SKASC. GDG Cloud and Cybersecurity Lead at SKASC. Hacker House Goa top-three project winner.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-dark.svg?v=20270102-2">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg?v=20270102-2" width="100%" alt="Surjune R S | AI and Software Engineer, Data Analyst, Cybersecurity Enthusiast. AWS AI Head at SKASC. GDG Cloud and Cybersecurity Lead at SKASC. Hacker House Goa top-three project winner.">
 </picture>
 
 <a href="https://www.linkedin.com/in/surjune/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="mailto:rajeswaris329@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-light.svg" height="44" alt="Email"></picture></a>
@@ -14,8 +14,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/about-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/about-light.svg" width="100%" alt="About: B.Sc. Data Science undergraduate at Sri Krishna Arts and Science College, building backend services, full-stack applications and cloud-native systems with Python, Java and TypeScript. My projects span geospatial analytics, low-latency search and AI security. I build with a focus on reliable APIs, testable code and practical deployments. Intern at SudoWall since November 2026; former CLIENS intern. Open to software development engineering internships.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/about-dark.svg?v=20270102-2">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/about-light.svg?v=20270102-2" width="100%" alt="About: I'm a B.Sc. Data Science student at SKASC. I enjoy working on problems that need both software and data. Constels has taken me into geospatial analytics, Sonic-RAG into multilingual search, and SudoWall into security for AI agents. Hackathons are a big part of how I learn: taking an idea, getting it to work under pressure, then refining it after the event. Open to Software and AI Engineering, Cybersecurity and Data Analyst opportunities.">
 </picture>
 
 <br><br>
@@ -66,35 +66,31 @@
 
 </details>
 
-### Experience
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/experience-dark.svg?v=20270102-2">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/experience-light.svg?v=20270102-2" width="100%" alt="Experience: SudoWall, Intern, NOV 2026 – NOW; CLIENS, Intern, AUG – OCT 2026; SKASC · Technical Co-Lead, Department of Computer Technology &amp; Data Science, AUG 2026 – NOW">
+</picture>
 
-- **SudoWall** — Intern | November 2026–present
-- **CLIENS** — Intern | August–October 2026
-- **Technical Co-Lead, Department of Computer Technology & Data Science, SKASC** | Since August 2026
-
-### Hackathons & achievements
-
-- **Hacker House Goa 2026** (Oct 2026) — Top-three winning project, SudoWall; selected among 247 builders at an event with 57,000+ applications.
-- **GDG Coimbatore / Tech for Good** (Aug 2026) — Most Deployable, Sustainable Cities & Climate Action.
-- **AgntID Hackathon** (Oct 2026) — Participated in the agent security challenge.
-- **NIRAL, Sri Shakthi Institute of Engineering and Technology** (Dec 2026) — Best Innovator and Best Project Built with ElevenLabs (Constels).
-- **FIESTAA ’26** (Feb 2026) — First prize, Tech in a Box.
-- **SRCAS Hackathon 2.0** (Dec 2025) — Third place, IT track.
-- **HACKMARATHON 2K26** (Feb 2026) — Third place.
-
-<br>
+<br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/stack-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/stack-light.svg" width="100%" alt="Tech stack: Python, Java, TypeScript, JavaScript, SQL, HTML, CSS, FastAPI, Flask, React, Next.js, Node.js, PostgreSQL, PostGIS, SQLite, SQLAlchemy, Pydantic, Git, Docker, GitHub Actions, Vercel, Render and AWS.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/achievements-dark.svg?v=20270102-2">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/achievements-light.svg?v=20270102-2" width="100%" alt="Hackathons and achievements: Hacker House Goa 2026, OCT 2026, TOP 3: Top-three winning project: SudoWall. Selected among 247 builders from 57,000+ applications.; GDG Coimbatore / Tech for Good, AUG 2026, AWARD: Most Deployable · Sustainable Cities &amp; Climate Action.; AgntID Hackathon, OCT 2026, PARTICIPANT: Participated in the agent security challenge.; NIRAL · Sri Shakthi Institute of Engineering and Technology, DEC 2026, DUAL AWARD: Best Innovator and Best Project Built with ElevenLabs for Constels.; FIESTAA ’26, FEB 2026, 1ST PRIZE: Tech in a Box.; SRCAS Hackathon 2.0, DEC 2025, 3RD PLACE: Third place in the IT track.; HACKMARATHON 2K26, FEB 2026, 3RD PLACE: Third place.">
+</picture>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/stack-dark.svg?v=20270102-2">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/stack-light.svg?v=20270102-2" width="100%" alt="Tech stack: Python, Java, TypeScript, JavaScript, SQL, HTML, CSS, FastAPI, Flask, React, Next.js, Node.js, PostgreSQL, PostGIS, SQLite, SQLAlchemy, Pydantic, Git, Docker, GitHub Actions, Vercel, Render and AWS.">
 </picture>
 
 <br><br>
 
 <a href="https://github.com/Surjune">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/activity-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/activity-light.svg" width="100%" alt="Contribution activity over the last 12 months, drawn as an isometric 3D calendar with total contributions, current and best streak, and peak day.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/activity-dark.svg?v=20270102-2">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/activity-light.svg?v=20270102-2" width="100%" alt="Contribution activity over the last 12 months, drawn as an isometric 3D calendar with total contributions, current and best streak, and peak day.">
 </picture>
 </a>
 
@@ -102,8 +98,8 @@
 
 <a href="https://github.com/Surjune?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/languages-dark.svg">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/languages-light.svg" width="100%" alt="Language breakdown across public repositories, with public repo, star, follower and pull request counts.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/languages-dark.svg?v=20270102-2">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/languages-light.svg?v=20270102-2" width="100%" alt="Language breakdown across public repositories, with public repo, star, follower and pull request counts.">
 </picture>
 </a>
 

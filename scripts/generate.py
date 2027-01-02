@@ -445,8 +445,49 @@ def card_work(p: dict, t: dict) -> str:
     return document(t, height, "".join(parts), f"Selected work: {names}", css)
 
 
+def card_timeline(p: dict, t: dict, key: str, heading: str) -> str:
+    """Matching static timeline cards with enough space for every title and result."""
+    parts = [label(t, PAD, 48, heading)]
+    rows = p[key]
+    y = 78
+    left = PAD + 18
+    timeline_x = 192
+    content_x = 214
+    content_w = RIGHT - content_x - 18
+    for row in rows:
+        title_lines = wrap(row["title"], 18, content_w)
+        detail_lines = wrap(row["description"], 14, content_w)
+        badge = row.get("badge")
+        title_top = y + 30
+        badge_top = title_top + 24 * len(title_lines) + 4
+        detail_top = badge_top + (26 if badge else 0)
+        row_height = max(92, detail_top + 21 * len(detail_lines) - y + 12)
+        parts.append(
+            f'<rect x="{PAD}" y="{y}" width="{WIDTH - 2 * PAD}" height="{row_height}" rx="12" '
+            f'fill="{t["panel"]}" stroke="{t["border"]}"/>'
+        )
+        parts.append(f'<path d="M{timeline_x} {y + 16}V{y + row_height - 16}" stroke="{t["border"]}"/>')
+        parts.append(f'<circle cx="{timeline_x}" cy="{y + 27}" r="4" fill="{t["accent2"]}"/>')
+        for i, line in enumerate(wrap(row["date"], 12, timeline_x - left - 12, mono=True)):
+            parts.append(text(left, title_top + 18 * i, line, 12, t["accent2"], mono=True, weight=600))
+        for i, line in enumerate(title_lines):
+            parts.append(text(content_x, title_top + 24 * i, line, 18, t["text"], weight=700))
+        if badge:
+            pill_w = width_of(badge, 11, mono=True) + 20
+            parts.append(f'<rect x="{content_x}" y="{badge_top - 11}" width="{pill_w:.1f}" height="22" rx="11" '
+                         f'fill="{t["chip"]}" stroke="{t["chip_border"]}"/>')
+            parts.append(text(content_x + 10, badge_top + 4, badge, 11, t["accent2"], mono=True, weight=600))
+        for i, line in enumerate(detail_lines):
+            parts.append(text(content_x, detail_top + 21 * i, line, 14, t["soft"]))
+        y += row_height + 10
+    accessible_title = heading + ": " + "; ".join(
+        f'{row["date"]} {row["title"]} {row.get("badge", "")} {row["description"]}' for row in rows
+    )
+    return document(t, y + 16, "".join(parts), accessible_title)
+
+
 def card_stack(p: dict, t: dict, icons: dict[str, str | None]) -> str:
-    parts = [label(t, PAD, 48, "03 — TECH STACK")]
+    parts = [label(t, PAD, 48, "05 — TECH STACK")]
     tile, gap = 56, 20
     x0 = 200
     y = 80
@@ -542,7 +583,7 @@ def card_activity(p: dict, t: dict, days: list[tuple[str, int]], stats: dict) ->
         sx, sy = project(x, y, h)
         return f"{sx * scale + off_x:.1f},{sy * scale + off_y:.1f}"
 
-    parts = [label(t, PAD, 48, "04 — ACTIVITY")]
+    parts = [label(t, PAD, 48, "06 — ACTIVITY")]
     order = sorted(prisms, key=lambda prism: (prism[0] * week_axis[1] + prism[1] * day_axis[1], prism[0]))
     for wx, wy, h, count in order:
         x1, x2, y1, y2 = wx + gap, wx + 1 - gap, wy + gap, wy + 1 - gap
@@ -596,7 +637,7 @@ def card_languages(p: dict, t: dict, shares: list[tuple[str, float]], numbers: l
     if rest > 0:
         shown.append(("Other", rest))
 
-    parts = [label(t, PAD, 48, "05 — LANGUAGES")]
+    parts = [label(t, PAD, 48, "07 — LANGUAGES")]
     cx, cy, outer, inner = 196, 224, 128, 90
     angle = -math.pi / 2
     gap = 0.014 if len(shown) > 1 else 0
@@ -715,6 +756,8 @@ def main() -> None:
             "hero": card_hero(profile, theme),
             "about": card_about(profile, theme),
             "work": card_work(profile, theme),
+            "experience": card_timeline(profile, theme, "experience", "03 — EXPERIENCE"),
+            "achievements": card_timeline(profile, theme, "achievements", "04 — HACKATHONS & ACHIEVEMENTS"),
             "stack": card_stack(profile, theme, icons),
             "activity": card_activity(profile, theme, days, stats),
             "languages": card_languages(profile, theme, shares, numbers),
@@ -725,7 +768,7 @@ def main() -> None:
             (out / f"{name}-{theme_name}.svg").write_text(svg, encoding="utf-8")
 
     print(
-        f"rendered {len(THEMES) * 8} cards: {stats['total']} contributions, "
+        f"rendered {len(THEMES) * 10} cards: {stats['total']} contributions, "
         f"streak {stats['current']}/{stats['best']}, {len(shares)} languages"
     )
 
