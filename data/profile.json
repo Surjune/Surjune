@@ -271,8 +271,8 @@
     {
       "date": "OCT 2026",
       "title": "AgntID Hackathon",
-      "description": "Participated in the agent security challenge.",
-      "badge": "PARTICIPANT"
+      "description": "PhishWarden: AI agents for phishing investigation and response, with AgntID enforcing safe action limits.",
+      "badge": "TOP 5"
     },
     {
       "date": "DEC 2026",
@@ -283,19 +283,19 @@
     {
       "date": "FEB 2026",
       "title": "FIESTAA ’26",
-      "description": "Tech in a Box.",
+      "description": "Tech in a Box at KPR Institute of Engineering and Technology: built a hardware solution for household water quality; won ₹2,000.",
       "badge": "1ST PRIZE"
     },
     {
       "date": "DEC 2025",
       "title": "SRCAS Hackathon 2.0",
-      "description": "Third place in the IT track.",
+      "description": "IoT Device Security Analyzer: automatic network discovery, vulnerability assessment and device risk scoring; third place in the IT track.",
       "badge": "3RD PLACE"
     },
     {
       "date": "FEB 2026",
       "title": "HACKMARATHON 2K26",
-      "description": "Third place.",
+      "description": "Led development and architecture of a cyber fraud evidence capture and prevention platform for scams, phishing and digital attacks. Third among 110+ teams.",
       "badge": "3RD PLACE"
     }
   ]

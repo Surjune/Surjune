@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-dark.svg?v=20270102-2">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg?v=20270102-2" width="100%" alt="Surjune R S | AI and Software Engineer, Data Analyst, Cybersecurity Enthusiast. AWS AI Head at SKASC. GDG Cloud and Cybersecurity Lead at SKASC. Hacker House Goa top-three project winner.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-dark.svg?v=20270102-3">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/hero-light.svg?v=20270102-3" width="100%" alt="Surjune R S | AI and Software Engineer, Data Analyst, Cybersecurity Enthusiast. AWS AI Head at SKASC. GDG Cloud and Cybersecurity Lead at SKASC. Hacker House Goa top-three project winner.">
 </picture>
 
 <a href="https://www.linkedin.com/in/surjune/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="mailto:rajeswaris329@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-dark.svg"><img src="https://raw.githubusercontent.com/Surjune/Surjune/output/btn-email-light.svg" height="44" alt="Email"></picture></a>
@@ -74,8 +74,8 @@
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/achievements-dark.svg?v=20270102-2">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/achievements-light.svg?v=20270102-2" width="100%" alt="Hackathons and achievements: Hacker House Goa 2026, OCT 2026, TOP 3: Top-three winning project: SudoWall. Selected among 247 builders from 57,000+ applications.; GDG Coimbatore / Tech for Good, AUG 2026, AWARD: Most Deployable · Sustainable Cities &amp; Climate Action.; AgntID Hackathon, OCT 2026, PARTICIPANT: Participated in the agent security challenge.; NIRAL · Sri Shakthi Institute of Engineering and Technology, DEC 2026, DUAL AWARD: Best Innovator and Best Project Built with ElevenLabs for Constels.; FIESTAA ’26, FEB 2026, 1ST PRIZE: Tech in a Box.; SRCAS Hackathon 2.0, DEC 2025, 3RD PLACE: Third place in the IT track.; HACKMARATHON 2K26, FEB 2026, 3RD PLACE: Third place.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/achievements-dark.svg?v=20270102-3">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/achievements-light.svg?v=20270102-3" width="100%" alt="Hackathons and achievements: Hacker House Goa 2026, OCT 2026, TOP 3: Top-three winning project: SudoWall. Selected among 247 builders from 57,000+ applications.; GDG Coimbatore / Tech for Good, AUG 2026, AWARD: Most Deployable · Sustainable Cities &amp; Climate Action.; AgntID Hackathon, OCT 2026, TOP 5: PhishWarden: AI agents for phishing investigation and response, with AgntID enforcing safe action limits.; NIRAL · Sri Shakthi Institute of Engineering and Technology, DEC 2026, DUAL AWARD: Best Innovator and Best Project Built with ElevenLabs for Constels.; FIESTAA ’26, FEB 2026, 1ST PRIZE: Tech in a Box at KPR Institute of Engineering and Technology: built a hardware solution for household water quality; won ₹2,000.; SRCAS Hackathon 2.0, DEC 2025, 3RD PLACE: IoT Device Security Analyzer: automatic network discovery, vulnerability assessment and device risk scoring; third place in the IT track.; HACKMARATHON 2K26, FEB 2026, 3RD PLACE: Led development and architecture of a cyber fraud evidence capture and prevention platform for scams, phishing and digital attacks. Third among 110+ teams.">
 </picture>
 
 <br><br>
