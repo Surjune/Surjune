@@ -39,17 +39,6 @@
 <a href="https://github.com/Surjune/airwatch"><b>AirWatch</b></a>
 </p>
 
-### Software projects
-
-| Project | Engineering focus |
-| :--- | :--- |
-| **[Constels](https://github.com/Surjune/Constels)** | Climate-aware concrete screening across 37 Tamil Nadu districts with geospatial site analysis, deterministic checks and downloadable PDF reports. |
-| **[SudoWall](https://github.com/ABDULMUNAFZ/sudowall)** | Co-developed an open-source firewall for AI agents that checks MCP tool calls, pauses risky actions and keeps tamper-evident audit records. HH Goa top-three winner. |
-| **[Sonic-RAG](https://github.com/Surjune/Sonic-Rag)** | Voice-enabled search in English, Hindi and Tamil with grounded responses and CPU retrieval. Project benchmark: 48 ms median retrieval latency. |
-| **[Prompt Shield](https://github.com/Surjune/Prompt_Shield)** | Browser extension, FastAPI policy engine and Next.js dashboard for prompt-injection defense, secret detection and redacted audit logging. |
-| **[AirWatch](https://github.com/Surjune/airwatch)** | Hyperlocal pollution hotspot detection using wind and sensor data, with source attribution and uncertainty-aware alerts for Indian cities. |
-
-
 <details>
 <summary><b>More things I've built</b></summary>
 
