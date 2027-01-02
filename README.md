@@ -67,8 +67,8 @@
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/experience-dark.svg?v=20270102-2">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/experience-light.svg?v=20270102-2" width="100%" alt="Experience: SudoWall, Intern, NOV 2026 – NOW; CLIENS, Intern, AUG – OCT 2026; SKASC · Technical Co-Lead, Department of Computer Technology &amp; Data Science, AUG 2026 – NOW">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/experience-dark.svg?v=20270102-4">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/experience-light.svg?v=20270102-4" width="100%" alt="Experience: SudoWall, Intern, NOV 2026 – NOW; CLIENS, Intern, AUG – OCT 2026">
 </picture>
 
 <br><br>
