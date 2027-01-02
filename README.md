@@ -14,8 +14,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/about-dark.svg?v=20270102-5">
-  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/about-light.svg?v=20270102-5" width="100%" alt="About: I'm a B.Sc. Data Science student at SKASC. I enjoy working on real-world problems and building things that make people's work a little easier and add value to society. I'm curious about pretty much everything, from AI and software to data and cybersecurity. Right now, I'm learning by trying things for myself, one project at a time. A jack of all trades in the making. Open to Software and AI Engineering, Cybersecurity and Data Analyst opportunities.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surjune/Surjune/output/about-dark.svg?v=20270102-6">
+  <img src="https://raw.githubusercontent.com/Surjune/Surjune/output/about-light.svg?v=20270102-6" width="100%" alt="About: I'm a B.Sc. Data Science student at SKASC. I enjoy working on real-world problems and building things that make people's work a little easier and add value to society. I'm curious about pretty much everything, from AI and software to data and cybersecurity. Right now, I'm learning by trying things for myself, one project at a time. A jack of all trades in the making. Open to Software and AI Engineering, Cybersecurity and Data Analyst opportunities.">
 </picture>
 
 <br><br>

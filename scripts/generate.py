@@ -372,25 +372,36 @@ def card_hero(p: dict, t: dict) -> str:
 
 def card_about(p: dict, t: dict) -> str:
     parts = [label(t, PAD, 48, "01 — ABOUT")]
-    y = 92
-    for line in wrap(p["about"], 16, 492):
+    # Use the full width for the introduction, then a compact, three-column
+    # information strip. Height follows the longest column, not a fixed panel.
+    y = 87
+    for line in wrap(p["about"], 16, RIGHT - PAD - 12):
         parts.append(text(PAD, y, line, 16, t["soft"]))
-        y += 27
-    left_end = y
+        y += 24
 
-    x0 = 592
-    y = 92
-    for item in p["now"]:
-        parts.append(text(x0, y, item["label"], 11, t["accent2"], mono=True, weight=600, spacing=1.4))
-        y += 22
-        for line in wrap(item["value"], 15, RIGHT - x0):
-            parts.append(text(x0, y, line, 15, t["text"]))
-            y += 22
-        y += 14
-    right_end = y - 14
-
-    height = int(max(left_end, right_end) + 24)
-    parts.append(f'<path d="M562 74V{height - 32}" stroke="{t["border"]}"/>')
+    divider_y = y - 2
+    parts.append(f'<path d="M{PAD} {divider_y}H{RIGHT}" stroke="{t["border"]}"/>')
+    entries = p["now"]
+    gap = 24
+    col_w = (RIGHT - PAD - max(0, len(entries) - 1) * gap) / max(1, len(entries))
+    label_y = divider_y + 27
+    value_y = label_y + 23
+    ends = []
+    separators = []
+    for i, item in enumerate(entries):
+        x = PAD + i * (col_w + gap)
+        if i:
+            separators.append(x - gap / 2)
+        parts.append(text(x, label_y, item["label"], 11, t["accent2"],
+                          mono=True, weight=600, spacing=1.4))
+        yy = value_y
+        for line in wrap(item["value"], 14.5, col_w - 6):
+            parts.append(text(x, yy, line, 14.5, t["text"]))
+            yy += 20
+        ends.append(yy - 20)
+    height = int(max(ends, default=divider_y) + 26)
+    for x in separators:
+        parts.append(f'<path d="M{x:.1f} {divider_y + 15}V{height - 18}" stroke="{t["border"]}"/>')
     return document(t, height, "".join(parts), f"About {p['name']}: {p['about']}")
 
 
